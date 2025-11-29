@@ -2,7 +2,6 @@ use argh::FromArgs;
 use carbonara::{
     BenchmarkExecutor, EnergyMeasurement, MeasurementConfig, MeasurementError, PowerSource,
 };
-use okstd::prelude::*;
 use std::{convert::Infallible, fmt::Display, process::Command, str::FromStr, time::Duration};
 use uom::si::{
     energy::{joule, kilowatt_hour},
